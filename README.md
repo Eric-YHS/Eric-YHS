@@ -1,129 +1,94 @@
-<div align="center">
+# Jiahai Huang (Eric-YHS)
 
-# Jiahai Huang (`Eric-YHS`)
+CS at Sun Yat-sen University, Guangzhou. I work on molecular graph generation and representation learning, LLM agents, and web or backend systems.
 
-**CS @ Sun Yat-sen University (SYSU) · AI for Science, LLM Agents & Full-Stack Systems**  
-**中山大学计算机 · 聚焦 AI for Science（分子图生成）、大模型智能体与全栈工程落地**
+中山大学计算机专业。主要做分子图生成与表征学习、大模型和 Agent 应用，也写全栈、后端网关和算法竞赛代码。
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-eric--yhs.github.io-2f6feb?style=flat-square&logo=githubpages&logoColor=white)](https://eric-yhs.github.io)
-[![Email](https://img.shields.io/badge/Email-huangjh359%40mail2.sysu.edu.cn-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:huangjh359@mail2.sysu.edu.cn)
-[![Location](https://img.shields.io/badge/Location-Guangzhou%2C%20China-0ea5e9?style=flat-square)](#)
-[![Focus](https://img.shields.io/badge/Focus-AI4S%20%7C%20LLM%20Agents%20%7C%20Full--Stack-10b981?style=flat-square)](#)
+[Portfolio (eric-yhs.github.io)](https://eric-yhs.github.io) · [Email](mailto:huangjh359@mail2.sysu.edu.cn) · [All Repositories](https://github.com/Eric-YHS?tab=repositories)
 
-</div>
+[Selected](#selected--代表项目) · [AI for Science](#ai-for-science--分子图与逆合成) · [LLM & Agents](#llm--agents--大模型与智能体) · [Full-Stack & Web](#full-stack--web--全栈与交互应用) · [Systems & ML](#systems--ml--系统网关与工业建模) · [Competitions](#competitions--竞赛) · [Notes](#notes--课程笔记)
 
----
+## Selected / 代表项目
 
-### Quick Navigation · 快速导航
+| Project | Summary / 简介 | Stack |
+| :--- | :--- | :--- |
+| [**MolMSAE**](https://github.com/Eric-YHS/MolMSAE) | Multi-scale autoencoder for molecular graphs separating fragment inventory, topology, and attachments.<br/>分子图多尺度自编码器，按化学片段层级拆分隐变量表征。 | `Python` `PyTorch` |
+| [**RARB_plus**](https://github.com/Eric-YHS/RARB_plus) | Retrieval-augmented retrosynthesis graph generation with weighted fingerprint retrieval and learned reranking.<br/>检索增强的逆合成图生成，结合加权指纹检索、条件注入与候选重排。 | `Python` `Diffusion` |
+| [**RS-MLLM**](https://github.com/Eric-YHS/RS-MLLM) | Remote-sensing 4B multimodal LLM with Multi-LoRA routing and the Yaogan-Chat QA backend (demo GIFs in repo).<br/>遥感多模态大模型分析系统，按问题类型自动切换 LoRA 权重。 | `Python` `LoRA` `Docker` |
+| [**ClawFlow**](https://github.com/Eric-YHS/ClawFlow) | Lightweight agent runtime kernel with workflow orchestration, checkpoint/resume, tool sandbox, and tracing.<br/>个人智能体运行时内核，带编排、断点续跑、工具沙箱和调用回放。 | `Python` `Docker` |
+| [**Postgraduate Exam Platform**](https://github.com/Eric-YHS/Postgraduate-Entrance-Exam-Mini-Program) | Web + WeChat Mini Program exam-prep LMS with WebRTC live Q&A, question bank, and AI tutor ([Demo](http://xiaoeduhub.online)).<br/>考研辅导全栈平台（Web 端 + 微信小程序），含直播答疑、题库与规划管理。 | `Express 5` `WebRTC` `SQLite` |
+| [**BigQuant**](https://github.com/Eric-YHS/BigQuant) / [**IMC**](https://github.com/Eric-YHS/IMC) | CSI 300 15-min factor modeling (0.898 public score, team peak #1); IMC 2026 C++/CUDA 3D mesh simplification (Kattis 76.14, rank 21).<br/>智量未来分钟级量化因子研究，以及 IMC 2026 C++/CUDA 三角网格简化。 | `Python` `C++` `CUDA` |
 
-| Audience · 访客视角 | Where to Look · 建议直接查看 |
-| :--- | :--- |
-| **Recruiters & HR · 招聘 / 合作速览** | [Featured Flagships](#-featured-flagships--精选代表作) · [Competitions & Track Record](#-competitions--challenges--算法量化与系统竞赛) · [Interactive Portfolio](https://eric-yhs.github.io) |
-| **AI & ML Researchers · 科研同行** | [AI for Science & Molecular Graphs](#-ai-for-science--分子图生成与逆合成) · [Multimodal LLM & Evaluation](#-llm-multimodal--ai-agents--大模型多模态与智能体) |
-| **Engineers & Builders · 工程同行** | [AI Agent Systems](#-llm-multimodal--ai-agents--大模型多模态与智能体) · [Full-Stack Products](#-full-stack-products--interactive-web--全栈产品与交互应用) · [Systems & Gateways](#%EF%B8%8F-systems-gateways--industrial-ml--系统工程网关与工业建模) |
+## AI for Science / 分子图与逆合成
 
----
-
-### ⭐ Featured Flagships · 精选代表作
-
-| Project · 项目 | Domain · 领域 | Highlights · 核心亮点 | Stack · 技术栈 |
-| :--- | :--- | :--- | :--- |
-| [**MolMSAE**](https://github.com/Eric-YHS/MolMSAE) | AI4S / Graph ML | Multi-scale molecular graph representation learning & chemically structured autoencoding<br/>分子图多尺度表征学习与结构解耦自编码器（含完整测试与 CI） | `PyTorch` `Python` `GNN` |
-| [**RARB_plus**](https://github.com/Eric-YHS/RARB_plus) | AI4S / Retrosynthesis | Retrieval-augmented retrosynthesis graph generation with weighted fingerprint retrieval & learned reranking<br/>检索增强逆合成图生成：多中心加权指纹检索、条件注入与学习重排 | `PyTorch` `Diffusion` `Graph Transformer` |
-| [**RS-MLLM**](https://github.com/Eric-YHS/RS-MLLM) | Multimodal LLM | Remote-sensing 4B multimodal LLM with Multi-LoRA dynamic routing & QA backend (`Demo GIFs` inside)<br/>遥感多模态大模型分析系统，集成 Multi-LoRA 智能路由与遥感问答后端 | `Python` `MLLM` `LoRA` `Docker` |
-| [**ClawFlow**](https://github.com/Eric-YHS/ClawFlow) | AI Agent Runtime | Lightweight AgentOS kernel: workflow orchestration, checkpoint/resume, tool sandbox & governance<br/>轻量级智能体运行时内核：编排、断点续跑、沙箱隔离、权限治理与可观测性 | `Python` `AgentOS` `Docker` `RAG` |
-| [**Postgraduate Exam Platform**](https://github.com/Eric-YHS/Postgraduate-Entrance-Exam-Mini-Program) | Full-Stack Product | Full-stack exam-prep platform (Web + WeChat Mini Program, WebRTC live Q&A, AI tutor, `94 commits`) · [Live Demo](http://xiaoeduhub.online)<br/>「研途总控台」全栈学习平台，覆盖三角色管理、直播答疑、题库与 AI 辅导 | `Express 5` `WebRTC` `SQLite` `MiniProgram` |
-| [**BigQuant**](https://github.com/Eric-YHS/BigQuant) / [**IMC**](https://github.com/Eric-YHS/IMC) | Quant & C++/CUDA | GIFP BigQuant CSI 300 15-min factor modeling (`0.898` public score, `#1` team peak, `180 commits`); IMC 2026 C++/CUDA 3D mesh simplification (`76.14 / Rank 21`)<br/>硬核竞赛实战：量化因子挖掘与高性能 C++/CUDA 几何优化 | `Python` `C++` `CUDA` `LightGBM` |
-
----
-
-### 🧬 AI for Science · 分子图生成与逆合成
-
-| Repository | Description · 简介 | Stack |
+| Repo | Summary / 简介 | Stack |
 | :--- | :--- | :--- |
 | [**MolMSAE**](https://github.com/Eric-YHS/MolMSAE) | Multi-scale latent representation learning and autoencoding for molecular graphs / 分子图多尺度表征学习与自编码器 | `Python` `PyTorch` |
-| [**GraphEncoder**](https://github.com/Eric-YHS/GraphEncoder) | Shape-aware 3D molecular encoders (Graphormer / PEARL / EGNN) & 3D diffusion / 3D 分子编码器与扩散生成 | `Python` `PyTorch` |
-| [**RARB_plus**](https://github.com/Eric-YHS/RARB_plus) | Retrieval-augmented graph generation for retrosynthesis with condition injection & reranking / 检索增强逆合成图生成 | `Python` `Diffusion` |
-| [**RGR**](https://github.com/Eric-YHS/RGR) | Retrosynthesis graph generation guided by latent-space representation alignment / 表征对齐引导的逆合成图生成 | `Python` `Markov Bridge` |
-| [**Representation-Guided-Discrete-Molecular-Graph-Retrosynthesis**](https://github.com/Eric-YHS/Representation-Guided-Discrete-Molecular-Graph-Retrosynthesis) | GRG: Representation-guided discrete molecular graph retrosynthesis with pretrained teacher encoders (Uni-RXN) / 表征引导离散分子图逆合成 | `Python` `RDKit` `PyTorch` |
-| [**RetroBridge**](https://github.com/Eric-YHS/RetroBridge) | Retrosynthesis as continuous-to-discrete diffusion in a latent graph space / 基于马尔可夫桥的离散分子图逆合成 | `Python` `PyTorch` |
+| [**GraphEncoder**](https://github.com/Eric-YHS/GraphEncoder) | Geometry-aware 3D molecular encoders (Graphormer, PEARL, EGNN) for probing and 3D diffusion / 3D 分子编码器与扩散生成实验 | `Python` `PyTorch` |
+| [**RARB_plus**](https://github.com/Eric-YHS/RARB_plus) | Retrieval-augmented graph generation for retrosynthesis with reranking and multitask training / 检索增强逆合成图生成 | `Python` `Diffusion` |
+| [**RGR**](https://github.com/Eric-YHS/RGR) | Retrosynthesis graph generation with offline teacher representation alignment / 表征对齐引导的逆合成图生成 | `Python` `Markov Bridge` |
+| [**Representation-Guided-Discrete-Molecular-Graph-Retrosynthesis**](https://github.com/Eric-YHS/Representation-Guided-Discrete-Molecular-Graph-Retrosynthesis) | Discrete molecular graph retrosynthesis guided by pretrained Uni-RXN embeddings / 预训练表征引导的离散分子图逆合成 | `Python` `RDKit` `PyTorch` |
+| [**RetroBridge**](https://github.com/Eric-YHS/RetroBridge) | Retrosynthesis as continuous-to-discrete diffusion in a latent graph space / 马尔可夫桥离散分子图逆合成 | `Python` `PyTorch` |
 
----
+## LLM & Agents / 大模型与智能体
 
-### 🤖 LLM, Multimodal & AI Agents · 大模型、多模态与智能体
-
-| Repository | Description · 简介 | Stack |
+| Repo | Summary / 简介 | Stack |
 | :--- | :--- | :--- |
-| [**RS-MLLM**](https://github.com/Eric-YHS/RS-MLLM) | Remote-sensing multimodal LLM with Multi-LoRA dynamic adapter routing & Yaogan-Chat QA / 遥感多模态大模型分析系统 | `Python` `LoRA` `Docker` |
-| [**ClawFlow**](https://github.com/Eric-YHS/ClawFlow) | Lightweight Agent Runtime / AgentOS Kernel for personal AI agents / 轻量级个人智能体运行时内核 | `Python` `AgentOS` `Docker` |
-| [**ZhiYun-Box**](https://github.com/Eric-YHS/ZhiYun-Box) | Autonomous project-tracking & evidence-verification agent (QwenPaw + ReMe BM25 memory + APScheduler) / 智云盒：持续跟踪与取证提醒 Agent | `Python` `SQLite` `BM25` |
-| [**MeetingSTT**](https://github.com/Eric-YHS/MeetingSTT) | Desktop meeting transcription & multi-agent minutes generator with multi-ASR fallback / 会议记录助手：多源语音转写与多 Agent 纪要 | `Python` `Whisper` `Multi-Agent` |
-| [**MeetingSTT-models**](https://github.com/Eric-YHS/MeetingSTT-models) | Published Whisper model manifests, checksums & release assets for MeetingSTT / MeetingSTT 本地语音模型资产清单 | `Python` `Whisper` `Releases` |
-| [**CWZX**](https://github.com/Eric-YHS/CWZX) | Smart financial intelligence platform: real-time stock feeds, news sentiment, RAG & ElasticSearch / 财闻智析：智能金融决策与 RAG 平台 | `Python` `FastAPI` `ElasticSearch` |
-| [**BiasBench**](https://github.com/Eric-YHS/BiasBench) | Multi-dimensional LLM answer-bias evaluation leaderboard prototype / 大模型回答偏见评测榜单原型 | `TypeScript` `Next.js` |
-| [**science-pop**](https://github.com/Eric-YHS/science-pop) | Async FastAPI backend crawling arXiv/PubMed papers into science-popularization articles via LLM workflows / 论文自动科普转化平台后端 | `Python` `FastAPI` `PostgreSQL` |
+| [**RS-MLLM**](https://github.com/Eric-YHS/RS-MLLM) | Remote-sensing multimodal LLM with Multi-LoRA routing and Yaogan-Chat backend / 遥感多模态大模型与 Multi-LoRA 路由 | `Python` `LoRA` `Docker` |
+| [**ClawFlow**](https://github.com/Eric-YHS/ClawFlow) | Lightweight agent runtime / AgentOS kernel with checkpointing, sandbox, and governance / 轻量级智能体运行时内核 | `Python` `Docker` |
+| [**ZhiYun-Box**](https://github.com/Eric-YHS/ZhiYun-Box) | Scheduled project-tracking agent using QwenPaw, ReMe BM25 memory, and SQLite / 智云盒：定时查证公告与条件提醒 Agent | `Python` `SQLite` `BM25` |
+| [**MeetingSTT**](https://github.com/Eric-YHS/MeetingSTT) | Desktop meeting transcription (Tencent, DashScope, faster-whisper fallback) and multi-agent minutes / 会议录音转写与纪要工具 | `Python` `Whisper` |
+| [**MeetingSTT-models**](https://github.com/Eric-YHS/MeetingSTT-models) | Whisper model release manifests and checksum scripts for MeetingSTT / MeetingSTT 本地 Whisper 模型清单与校验脚本 | `Python` `Whisper` |
+| [**CWZX**](https://github.com/Eric-YHS/CWZX) | Financial app combining live stock quotes, news sentiment, RAG, and ElasticSearch / 财闻智析：股票行情、情绪分析与 RAG 平台 | `Python` `FastAPI` `ElasticSearch` |
+| [**BiasBench**](https://github.com/Eric-YHS/BiasBench) | Next.js leaderboard prototype for evaluating LLM answer bias across dimensions / 大模型回答偏见评测榜单原型 | `TypeScript` `Next.js` |
+| [**science-pop**](https://github.com/Eric-YHS/science-pop) | Async FastAPI service crawling arXiv and PubMed into science-popularization drafts via LLM workflows / 论文抓取与自动科普转写后端 | `Python` `FastAPI` `PostgreSQL` |
 
----
+## Full-Stack & Web / 全栈与交互应用
 
-### 🌐 Full-Stack Products & Interactive Web · 全栈产品与交互应用
-
-| Repository | Description · 简介 | Stack |
+| Repo | Summary / 简介 | Stack |
 | :--- | :--- | :--- |
-| [**Postgraduate-Entrance-Exam-Mini-Program**](https://github.com/Eric-YHS/Postgraduate-Entrance-Exam-Mini-Program) | Full-stack exam-prep LMS (Web + WeChat Mini Program, WebRTC live Q&A, AI tutor) · [Live Demo](http://xiaoeduhub.online) / 研途总控台全栈学习平台 | `JavaScript` `Express 5` `WebRTC` |
-| [**unsigned-verdict**](https://github.com/Eric-YHS/unsigned-verdict) | Zero-dependency Gothic AI narrative mystery game (rule engine + LLM NPCs + SQLite) / 《未签的判决》零依赖 AI 叙事推理游戏 | `Node.js` `SQLite` `HTML/CSS/JS` |
-| [**RGL**](https://github.com/Eric-YHS/RGL) | Interactive 3D urban pedestrian traffic-light behavioral experiment site with XLSX export / 行人过街红绿灯 3D Web 实验站点 | `TypeScript` `Three.js` `Vite` |
-| [**Software-Engineering**](https://github.com/Eric-YHS/Software-Engineering) | Community fresh-food group-buying system (React 19 + Express 5 + PostgreSQL + Spring Boot) / 社区生鲜团购全栈系统 | `React` `Express` `PostgreSQL` `Java` |
+| [**Postgraduate-Entrance-Exam-Mini-Program**](https://github.com/Eric-YHS/Postgraduate-Entrance-Exam-Mini-Program) | Exam-prep LMS across Web and WeChat Mini Program with WebRTC live Q&A ([Demo](http://xiaoeduhub.online)) / 研途总控台：Web 与小程序考研辅导平台 | `JavaScript` `Express 5` `WebRTC` |
+| [**unsigned-verdict**](https://github.com/Eric-YHS/unsigned-verdict) | Zero-dependency Gothic AI mystery game built on vanilla Web, Node.js, and SQLite / 《未签的判决》零依赖 AI 叙事推理游戏 | `Node.js` `SQLite` `HTML/CSS/JS` |
+| [**RGL**](https://github.com/Eric-YHS/RGL) | 3D urban pedestrian traffic-light experiment site in Three.js with XLSX export / 行人过街红绿灯 3D 交互实验站点 | `TypeScript` `Three.js` `Vite` |
+| [**Software-Engineering**](https://github.com/Eric-YHS/Software-Engineering) | Community fresh-food group-buying system in React 19, Express 5, PostgreSQL, and Spring Boot / 社区生鲜团购课程全栈项目 | `React` `Express` `PostgreSQL` `Java` |
 
----
+## Systems & ML / 系统、网关与工业建模
 
-### ⚙️ Systems, Gateways & Industrial ML · 系统工程、网关与工业建模
-
-| Repository | Description · 简介 | Stack |
+| Repo | Summary / 简介 | Stack |
 | :--- | :--- | :--- |
-| [**Gateway**](https://github.com/Eric-YHS/Gateway) | Enterprise IIS reverse proxy & device-authorization gateway for legacy ERP/SPA systems / 企业内网老系统反向代理与设备授权网关 | `C#` `.NET 4.7.2` `IIS` `SQLite` |
-| [**Valid_Page**](https://github.com/Eric-YHS/Valid_Page) | Modern ASP.NET Core + YARP unified auth gateway with HMAC-SHA256 device signing & Docker / 现代版统一认证反向代理网关 | `C#` `ASP.NET Core` `YARP` `Docker` |
-| [**waste-incineration**](https://github.com/Eric-YHS/waste-incineration) | Multi-horizon (1–5 min) TCN forecasting for industrial waste-incineration main steam flow (`~1.72 ms` CPU) / 工业垃圾焚烧主蒸汽流量多期 TCN 预测 | `Python` `PyTorch` `TCN` |
-| [**Action-Recognition**](https://github.com/Eric-YHS/Action-Recognition) | Indoor fitness action recognition via MediaPipe 3D pose template matching & IMU references / 摄像头姿态估计与传感器健身动作识别 | `Python` `MediaPipe` `OpenCV` |
+| [**Gateway**](https://github.com/Eric-YHS/Gateway) | IIS reverse proxy and device-authorization gateway for legacy .NET Framework 4.7.2 intranets / 企业内网老系统 IIS 反向代理与设备授权网关 | `C#` `.NET 4.7.2` `IIS` `SQLite` |
+| [**Valid_Page**](https://github.com/Eric-YHS/Valid_Page) | ASP.NET Core and YARP unified auth gateway with HMAC-SHA256 device signing / ASP.NET Core + YARP 统一认证网关 | `C#` `ASP.NET Core` `YARP` `Docker` |
+| [**waste-incineration**](https://github.com/Eric-YHS/waste-incineration) | Multi-horizon (1 to 5 min) TCN forecasting for waste-incineration steam flow (1.72 ms on CPU) / 垃圾焚烧主蒸汽流量多期 TCN 预测 | `Python` `PyTorch` `TCN` |
+| [**Action-Recognition**](https://github.com/Eric-YHS/Action-Recognition) | Fitness action detection via MediaPipe 3D pose template matching and IMU references / 摄像头姿态估计与传感器健身动作识别 | `Python` `MediaPipe` `OpenCV` |
 
----
+## Competitions / 竞赛
 
-### 🏆 Competitions & Challenges · 算法、量化与系统竞赛
-
-| Repository | Description · 简介 | Highlight / Stack |
+| Repo | Summary / 简介 | Result / Stack |
 | :--- | :--- | :--- |
-| [**BigQuant**](https://github.com/Eric-YHS/BigQuant) | CSI 300 15-min quantitative alpha factor research & ML modeling (GIFP BigQuant) / 智量未来：沪深 300 分钟级量化因子研究 | `0.898` Public Score · `#1` Team Peak · `Python` |
-| [**IMC**](https://github.com/Eric-YHS/IMC) | IMC 2026 Problem B high-performance 3D triangle mesh simplification solver (QEM) / 3D 三角网格简化竞赛高性能求解器 | `Kattis 76.14` · `Rank 21` · `C++` `CUDA` |
-| [**Quantum-Computing**](https://github.com/Eric-YHS/Quantum-Computing) | Noise-adaptive NISQ quantum circuit compiler (Cirq & Stim tracks) / 噪声自适应量子线路编译器挑战赛 | `Python` `Cirq` `Stim` |
-| [**Tencent-KaiWu**](https://github.com/Eric-YHS/Tencent-KaiWu) | Deep reinforcement learning agent (PPO / custom DRL) for Tencent KaiWu "Canyon Hunt" / 腾讯开悟「峡谷追猎」强化学习竞赛 | `Python` `KaiwuDRL` `PPO` |
-| [**seekdb-amd-competition**](https://github.com/Eric-YHS/seekdb-amd-competition) | 2026 Database & AMD Competition fork of OceanBase SeekDB / 2026 数据库大赛 SeekDB 竞赛分支 | `C++` `Database` `Vector Search` |
+| [**BigQuant**](https://github.com/Eric-YHS/BigQuant) | CSI 300 15-minute alpha factor research for GIFP BigQuant / 智量未来沪深 300 15 分钟量化因子研究 | `0.898` public score · team peak `#1` · `Python` |
+| [**IMC**](https://github.com/Eric-YHS/IMC) | IMC 2026 Problem B 3D triangle mesh simplification solver (QEM) / IMC 2026 3D 三角网格简化求解器 | `Kattis 76.14` · `Rank 21` · `C++` `CUDA` |
+| [**Quantum-Computing**](https://github.com/Eric-YHS/Quantum-Computing) | Noise-adaptive NISQ quantum circuit compiler on Cirq and Stim tracks / 噪声自适应 NISQ 量子线路编译器 | `Python` `Cirq` `Stim` |
+| [**Tencent-KaiWu**](https://github.com/Eric-YHS/Tencent-KaiWu) | PPO and custom DRL agents for Tencent KaiWu Canyon Hunt / 腾讯开悟「峡谷追猎」强化学习智能体 | `Python` `KaiwuDRL` `PPO` |
+| [**seekdb-amd-competition**](https://github.com/Eric-YHS/seekdb-amd-competition) | OceanBase SeekDB fork for the 2026 Database and AMD Competition / 2026 数据库大赛 SeekDB 竞赛分支 | `C++` `Database` |
 
----
+## Notes / 课程笔记
 
 <details>
-<summary><strong>📚 Personal Site & Study Notes · 个人站点与课程笔记 (4 repos)</strong></summary>
+<summary>Study notes and site source / 课程笔记与个人站点源码 (4)</summary>
 
 <br/>
 
-| Repository | Description · 简介 |
+| Repo | Summary / 简介 |
 | :--- | :--- |
-| [**Eric-YHS.github.io**](https://github.com/Eric-YHS/Eric-YHS.github.io) | Bilingual interactive personal portfolio hosted at [eric-yhs.github.io](https://eric-yhs.github.io) / 中英双语交互式个人作品集网站 |
-| [**parallel-theory**](https://github.com/Eric-YHS/parallel-theory) | Structured notes & exam checklists for Parallel Programming & Algorithms / 并行程序设计与算法复习笔记 |
-| [**Linear-Algebra**](https://github.com/Eric-YHS/Linear-Algebra) | Structured Markdown & LaTeX study notes on Linear Algebra / 线性代数复习笔记 |
-| [**Data-Structure**](https://github.com/Eric-YHS/Data-Structure) | Structured Markdown study notes on Data Structures / 数据结构复习笔记 |
+| [**Eric-YHS.github.io**](https://github.com/Eric-YHS/Eric-YHS.github.io) | Static bilingual project index at [eric-yhs.github.io](https://eric-yhs.github.io) / 个人项目主页源码 |
+| [**parallel-theory**](https://github.com/Eric-YHS/parallel-theory) | Parallel Programming and Algorithms course notes and checklists / 并行程序设计与算法复习笔记 |
+| [**Linear-Algebra**](https://github.com/Eric-YHS/Linear-Algebra) | Linear Algebra Markdown and LaTeX notes / 线性代数复习笔记 |
+| [**Data-Structure**](https://github.com/Eric-YHS/Data-Structure) | Data Structures Markdown notes / 数据结构复习笔记 |
 
 </details>
 
----
+## Stack / 常用技术栈
 
-### 🛠 Tech Stack · 技术栈
-
-- **AI / ML & Science**: ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![RDKit](https://img.shields.io/badge/RDKit-Molecular%20ML-2e7d32?style=flat-square) ![Graph ML](https://img.shields.io/badge/Graph%20ML-Diffusion%20%7C%20GNN-6366f1?style=flat-square) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-- **LLM & Agents**: ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![RAG](https://img.shields.io/badge/RAG%20%26%20Agents-Multi--LoRA%20%7C%20AgentOS-0f766e?style=flat-square) ![ElasticSearch](https://img.shields.io/badge/ElasticSearch-005571?style=flat-square&logo=elasticsearch&logoColor=white) ![Whisper](https://img.shields.io/badge/ASR-Faster--Whisper-475569?style=flat-square)
-- **Full-Stack & 3D Web**: ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
-- **Systems & Infra**: ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white) ![C#](https://img.shields.io/badge/C%23-.NET%20%7C%20YARP-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
----
-
-<div align="center">
-  <sub>Explore all projects with interactive category filters at <a href="https://eric-yhs.github.io">eric-yhs.github.io</a> · Feel free to reach out via <a href="mailto:huangjh359@mail2.sysu.edu.cn">email</a>.</sub>
-</div>
+- ML and AI4S (`Python`, `PyTorch`, `RDKit`, `Graphormer / EGNN`, `LightGBM`, `Jupyter`)
+- LLM and Backend (`FastAPI`, `Express`, `ASP.NET Core / YARP`, `PostgreSQL`, `SQLite`, `ElasticSearch`, `Docker`)
+- Web and Systems (`TypeScript`, `React`, `Next.js`, `Three.js`, `C++`, `CUDA`, `C#`)
